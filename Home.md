@@ -7,7 +7,3 @@ Please message **Pieter#8471** on discord for support or join my discord https:/
 
 Do not distribute the skript without permission! Thanks in advance :)
 
-### Buy me a coffee!
-
-[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](simons.pieter1998@gmail.com)
-
