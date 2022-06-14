@@ -16,8 +16,7 @@ Do not distribute the skript without permission! Thanks in advance :)
 * Robot upgrades
 * Individual user files
 * Manage online players
-* Plugin like configuration:
-* Configure everything from /plugins/Robot folder!
+* Plugin like configuration: Configure everything from /plugins/Robot folder!
 
 # 2. Supported Economies
 Skript Robots support essentials economy and any skript variable you would like
