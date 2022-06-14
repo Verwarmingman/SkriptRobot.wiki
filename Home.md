@@ -1,3 +1,4 @@
+**💻Skript Robot 💻 [1.16 1.18] ✨ GUI Based Robots ✨**
 
 This skript allows you to make custom, upgradable robots. It includes vault balance and skript list variable (custom currencies) support.
 Place the skript inside your /scripts folder, /sk reload robots and the folder /plugins/Robots with messagesyml, config.yml, robots.yml and a player data folder should be generated automatically! Regen the default files by removing the old ones.
