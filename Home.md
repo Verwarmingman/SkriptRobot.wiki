@@ -19,22 +19,22 @@ Do not distribute the skript without permission! Thanks in advance :)
 * Plugin like configuration:
 * Configure everything from /plugins/Robot folder!
 
-# 2. SUPPORTED ECONOMIES
+# 2. Supported Economies
 Skript Robots support essentials economy and any skript variable you would like
 * Follow the instructions in the config to setup the custom skript variables
 * Different economies possible for robot upgrades and robot rewards
 * Default economy is essentials
 
-# 3. DEPENDENCIES
+# 3. Dependencies
 * Skript v2.6.1
 * Skript-gui v1.3-beta1
 * Skript-yaml v1.4
 * SkBee v1.15.1
 * Vault vLatest
 
-# 4. SUPPORT
+# 4. Support
 Join the discord for resource support.
 * Link: https://discord.gg/FM6RehvA3E
 
-# 5. BUY ME A COFFEE
+# 5. Buy me a coffee
 [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/donate/?hosted_button_id=JB4NKKD3LEA5N)
