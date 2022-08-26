@@ -26,9 +26,9 @@ Skript Robots support essentials/vault economy and any skript variable you would
 
 # 3. Dependencies
 * Skript v2.6.X
-* Skript-gui v1.3-beta1
-* Skript-yaml v1.4
-* SkBee v1.15.1
+* Skript-gui vLatest
+* Skript-yaml vLatest
+* SkBee v2.1.0
 * Vault vLatest
 
 # 4. Support
